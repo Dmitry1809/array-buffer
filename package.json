@@ -1,0 +1,33 @@
+{
+  "name": "arraybuffer",
+  "version": "1.0.0",
+  "description": "**Важно**: каждая задача выполняется в виде отдельного проекта с собственным GitHub репозиторием.",
+  "homepage": "https://github.com/Dmitry1809/array-buffer#readme",
+  "bugs": {
+    "url": "https://github.com/Dmitry1809/array-buffer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dmitry1809/array-buffer.git"
+  },
+  "license": "ISC",
+  "author": "Dmitry1809",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --coverage",
+    "lint": "eslint"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.29.7",
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.4.1",
+    "globals": "^17.6.0",
+    "jest": "^30.4.2"
+  },
+  "dependencies": {
+    "core-js": "^3.49.0"
+  }
+}
